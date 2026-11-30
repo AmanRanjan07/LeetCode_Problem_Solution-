@@ -13,6 +13,7 @@ class Solution {
         // }
         // return length;
 
+
         int length = 0;
         int i = s.length() - 1;
         while(i >= 0 && s.charAt(i) == ' '){
