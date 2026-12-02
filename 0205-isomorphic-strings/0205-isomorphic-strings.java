@@ -1,5 +1,7 @@
 class Solution {
     public boolean isIsomorphic(String s, String t) {
+       
+
         int [] Smap = new int[256];
         int [] Tmap = new int[256];
 
