@@ -1,6 +1,8 @@
 class Solution {
     public boolean isIsomorphic(String s, String t) {
-       
+        if (s.length() != t.length()) {
+            return false;
+        }
 
         int [] Smap = new int[256];
         int [] Tmap = new int[256];
