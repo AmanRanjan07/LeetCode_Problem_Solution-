@@ -1,21 +1,19 @@
 class Solution {
     public boolean isIsomorphic(String s, String t) {
-        if (s.length() != t.length()) {
+        if(s.length() != t.length()){
             return false;
         }
-
-        int [] Smap = new int[256];
-        int [] Tmap = new int[256];
+        int []mapS = new int[256];
+        int []mapT = new int[256];
 
         for(int i=0;i<s.length();i++){
-            char sch = s.charAt(i);
-            char tch = t.charAt(i);
-
-            if(Smap[sch] != Tmap[tch]){
+            char chS = s.charAt(i);
+            char chT = t.charAt(i);
+            if(mapS[chS] != mapT[chT]){
                 return false;
             }
-            Smap[sch] = i+1;
-            Tmap[tch] = i+1;
+            mapS[chS] = i+1;
+            mapT[chT] = i+1;
         }
         return true;
     }
