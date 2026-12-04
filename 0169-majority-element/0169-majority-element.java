@@ -1,13 +1,14 @@
 class Solution {
     public int majorityElement(int[] nums) {
+
         int candidate = 0;
         int votecount = 0;
-        for(int num : nums){
+        for (int num : nums){
             if(votecount == 0){
                 candidate = num;
             }
             if(num == candidate){
-                votecount++;
+                votecount ++;
             }
             else{
                 votecount--;
