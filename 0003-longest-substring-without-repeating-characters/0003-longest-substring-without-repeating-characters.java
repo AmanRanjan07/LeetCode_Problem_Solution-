@@ -1,5 +1,6 @@
 class Solution {
     public int lengthOfLongestSubstring(String s) {
+
         int maxLen = 0;
         for(int i=0;i<s.length();i++){
             HashSet<Character> set = new HashSet<>();
