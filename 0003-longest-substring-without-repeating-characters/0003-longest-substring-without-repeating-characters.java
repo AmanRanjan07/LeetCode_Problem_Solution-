@@ -8,7 +8,7 @@ class Solution {
                     break;
                 set.add(s.charAt(j));
                 maxLen = Math.max(maxLen,j-i+1);
-            } 
+            }
         }
         return maxLen;
     }
