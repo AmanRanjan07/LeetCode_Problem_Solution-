@@ -274,6 +274,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AmanRanjan07/LeetCode_Problem_Solution-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/AmanRanjan07/LeetCode_Problem_Solution-/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/AmanRanjan07/LeetCode_Problem_Solution-/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/AmanRanjan07/LeetCode_Problem_Solution-/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/AmanRanjan07/LeetCode_Problem_Solution-/tree/master/0287-find-the-duplicate-number) |
 | [1004-max-consecutive-ones-iii](https://github.com/AmanRanjan07/LeetCode_Problem_Solution-/tree/master/1004-max-consecutive-ones-iii) |
 ## Trie
@@ -449,4 +450,8 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/AmanRanjan07/LeetCode_Problem_Solution-/tree/master/0062-unique-paths) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/AmanRanjan07/LeetCode_Problem_Solution-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
